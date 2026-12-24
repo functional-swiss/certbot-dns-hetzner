@@ -17,7 +17,7 @@ apt update && apt install -y curl jq dnsutils certbot
 **Download the hook script**:
 
 ```bash
-curl -sL "https://github.com/functional-swiss/certbot-dns-hetzner/raw/v2-console-api/certbot-hook-hetzner" \
+curl -sfL "https://github.com/functional-swiss/certbot-dns-hetzner/raw/main/certbot-hook-hetzner" \
   > /usr/local/bin/certbot-hook-hetzner && chmod +x /usr/local/bin/certbot-hook-hetzner
 ```
 
@@ -103,7 +103,7 @@ v1 used the legacy Hetzner DNS Console API (`dns.hetzner.com/api/v1`), which is 
 
 4. **Update the script**:
    ```bash
-   curl -sL "https://github.com/functional-swiss/certbot-dns-hetzner/raw/v2-console-api/certbot-hook-hetzner" \
+   curl -sfL "https://github.com/functional-swiss/certbot-dns-hetzner/raw/main/certbot-hook-hetzner" \
      > /usr/local/bin/certbot-hook-hetzner && chmod +x /usr/local/bin/certbot-hook-hetzner
    ```
 
